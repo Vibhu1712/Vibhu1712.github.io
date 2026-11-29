@@ -33,7 +33,8 @@ SHOTS = [
     ('home', 'after-heading', floats([('home', 'Home')])),
     ('home', 'after-table', strip([('home-charts-1', 'Where it went · how you paid'), ('home-charts-2', 'Monthly average · this month vs last')])),
     ('transactions', 'after-heading', strip([('transactions', 'Transactions'), ('money-in', 'Filtered to money in'),
-                                             ('add-transaction', 'Add a transaction'), ('transaction', "A transaction's page")])),
+                                             ('add-transaction', 'Add a transaction'), ('transaction', "A transaction's page"),
+                                             ('foreign-spend', 'A payment in dollars (≈ estimate)')])),
     ('accounts', 'after-heading', strip([('accounts', 'Accounts'), ('card', "A card's statement, by bill"),
                                          ('account-page', "An account's page"), ('add-account', 'Add an account')])),
     ('budget', 'after-heading', strip([('budget', 'Budget'), ('budget-category', "A budget's page"), ('budgets-editor', 'Edit budgets'), ('calculator', 'Calculator')])),
@@ -42,7 +43,8 @@ SHOTS = [
     ('summary', 'after-heading', floats([('summary', 'Summary')])),
     ('settings', 'after-heading', strip([('settings-1', 'Budget month · categories'), ('settings-2', 'Appearance · app lock · SMS'), ('settings-email', 'Email alerts'),
                                          ('settings-3', 'Drive backup · live Sheet · Excel'), ('settings-4', 'SMS, email or app? · troubleshooting'),
-                                         ('recent-alerts', 'Recent alerts'), ('check-message', 'Check a message')])),
+                                         ('recent-alerts', 'Recent alerts'), ('check-message', 'Check a message'),
+                                         ('teach-format', 'Teach PaiYo'), ('formats-taught', 'Formats you taught')])),
 ]
 for hid, where, html in SHOTS:
     m = re.search(rf'<h3 id="{hid}">[^<]*</h3>', body)
