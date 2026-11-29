@@ -8,9 +8,9 @@
 <link rel="icon" href="img/icon-32.png"><link rel="apple-touch-icon" href="img/icon-192.png"><link rel="stylesheet" href="style.css"></head>
 <body>
 <header class="band"><nav class="top"><a class="brand" href="index.html"><img class="coin" src="img/icon-192.png" alt="">PaiYo</a><a href="index.html">Home</a><a href="guide.html" class="on">Guide</a><a href="privacy.html">Privacy</a></nav>
-<h1>User guide</h1><p>Every screen, every control, and the answers to the questions people ask.</p></header>
+<h1>User guide</h1><p>Every screen, every control, and the answers to the questions testers ask.</p></header>
 <main class="sheet guide">
-<p><em>Last reviewed: 25 Nov 2026.</em></p>
+<p><em>Last reviewed: 29 Nov 2026.</em></p>
 <hr />
 <h2 id="contents">Contents</h2>
 <ol>
@@ -37,14 +37,15 @@
 <li><strong>Summary</strong> by category, payment method and top merchants.</li>
 <li><strong>Excel export</strong>, an optional <strong>live Google Sheet</strong>, and <strong>encrypted backups</strong> to your own Google Drive.</li>
 </ul>
-<p>Everything is worked out on the phone. There is no PaiYo server, no PaiYo account, no ads and no analytics. The only things that ever leave the phone are what you switch on yourself: reading your own Gmail, backups to your own Drive, and rows written to your own Sheet. Alerts are read with the phone's SMS permission; personal SMS are ignored and one-time passwords are never stored.</p>
+<p>Everything is worked out on the phone. There is no PaiYo server, no PaiYo account, no ads and no analytics. The only things that ever leave the phone are what you switch on yourself: reading your own mailbox (Gmail, Yahoo Mail or another), backups to your own Drive, and rows written to your own Sheet. Alerts are read with the phone's SMS permission; personal SMS are ignored and one-time passwords are never stored.</p>
 <p>PaiYo is built for Indian banking: ₹ amounts, lakh grouping, UPI, RuPay, RD/FD, AMFI mutual-fund NAVs, NPS, CAMS/KFintech statements, and salary-day budget months with Delhi gazetted holidays built in.</p>
 <hr />
 <h2 id="2-getting-started">2. Getting started</h2>
 <h3 id="installing">Installing</h3>
-<p>PaiYo is on <strong>Google Play</strong>: open the Play Store, search for <strong>PaiYo</strong>, or go straight to https://play.google.com/store/apps/details?id=app.paiyo and tap <strong>Install</strong>. It's free, for Android phones, and updates arrive through Play. (Building it yourself from source is covered in <code>README.md</code>.)</p>
+<p>PaiYo is on <strong>Google Play</strong>: open the Play Store, search for <strong>PaiYo</strong>, or go straight to https://play.google.com/store/apps/details?id=app.paiyo and tap <strong>Install</strong>. It's free, for Android phones, and updates arrive through Play. </p>
 <p><em>Moving from an earlier test build</em> (one installed from a file or Firebase)? The Play version is signed differently, so it can't install over it. Back up first (<em>Settings → Google Drive backup → Back up now</em>), uninstall the old PaiYo, install from Play, then tap <strong>Restore backup</strong> on the first screen.</p>
 <h3 id="first-run">First run</h3>
+<div class="shots"><figure><img src="img/welcome.png" alt="Welcome" loading="lazy" onerror="this.parentNode.classList.add('missing')"><figcaption>Welcome</figcaption></figure><figure><img src="img/privacy.png" alt="Your data stays with you" loading="lazy" onerror="this.parentNode.classList.add('missing')"><figcaption>Your data stays with you</figcaption></figure><figure><img src="img/sms-access.png" alt="Allow SMS access" loading="lazy" onerror="this.parentNode.classList.add('missing')"><figcaption>Allow SMS access</figcaption></figure></div>
 <p>PaiYo opens with four short screens:</p>
 <ol>
 <li><strong>Welcome</strong> — what the app does.</li>
@@ -62,9 +63,11 @@
 <h3 id="moving-around">Moving around</h3>
 <p>A floating <strong>dock bar</strong> along the bottom holds all seven screens: <strong>Home, Transactions, Accounts, Budget, Bills, Summary, Settings</strong>. Tap an icon, or <strong>swipe left or right</strong> anywhere on a page to move to the next one. Sliding a finger along the bar magnifies the icon under it, Dock-style (off when the phone's <em>Remove animations</em> setting is on). Changing page gives a light tick you can feel, if the phone's <em>Touch feedback</em> (vibration) setting is on. On narrow phones or large display sizes the bar scrolls sideways.</p>
 <p>The header on most screens has <strong>⟳ Sync now</strong> (reads new SMS and email, refreshes prices, pushes the Sheet) and a <strong>share icon</strong> that exports the Excel file.</p>
+<p>Explanations sit behind <strong>ⓘ</strong> so the screens show figures and buttons: on each Home card, <em>Net position</em> and <em>Import a statement</em> (Accounts), <em>Where it went</em> (Summary), the Bills intro, the title of the <strong>Budgets</strong> editor and of a budget's dialog, and the <strong>How accounts work</strong> / <strong>How budgets work</strong> links at the end of those screens. Tap one for a short sheet.</p>
 <hr />
 <h2 id="3-the-seven-screens">3. The seven screens</h2>
 <h3 id="home">Home</h3>
+<div class="shotpair"><figure class="shot"><img src="img/home.png" alt="Home" loading="lazy" onerror="this.parentNode.classList.add('missing')"><figcaption>Home</figcaption></figure></div>
 <p>The dashboard. Each chart has a legend with values; tap columns and slices, drag across line charts to read values. Colours follow a fixed, colour-blind-checked order.</p>
 <table>
 <thead>
@@ -104,20 +107,22 @@
 </tr>
 </tbody>
 </table>
+<div class="shots"><figure><img src="img/home-charts-1.png" alt="Where it went · how you paid" loading="lazy" onerror="this.parentNode.classList.add('missing')"><figcaption>Where it went · how you paid</figcaption></figure><figure><img src="img/home-charts-2.png" alt="Monthly average · this month vs last" loading="lazy" onerror="this.parentNode.classList.add('missing')"><figcaption>Monthly average · this month vs last</figcaption></figure></div>
 <h3 id="transactions">Transactions</h3>
+<div class="shots"><figure><img src="img/transactions.png" alt="Transactions" loading="lazy" onerror="this.parentNode.classList.add('missing')"><figcaption>Transactions</figcaption></figure><figure><img src="img/money-in.png" alt="Filtered to money in" loading="lazy" onerror="this.parentNode.classList.add('missing')"><figcaption>Filtered to money in</figcaption></figure><figure><img src="img/add-transaction.png" alt="Add a transaction" loading="lazy" onerror="this.parentNode.classList.add('missing')"><figcaption>Add a transaction</figcaption></figure><figure><img src="img/transaction.png" alt="A transaction's page" loading="lazy" onerror="this.parentNode.classList.add('missing')"><figcaption>A transaction's page</figcaption></figure></div>
 <p>The month view. At the top: <strong>‹ October 2026 ›</strong> (swipe the month row or tap the arrows to change month; it shows the budget month's date range), <strong>Spent / Received</strong> totals, <strong>Money out / Money in</strong> filter chips, and a <strong>search box</strong>. Scrolling down folds the totals, chips and search box away, leaving the month row; pull down at the top to bring them back. Rows are grouped by day.</p>
 <p><strong>Search</strong> covers all months: type a merchant, category, bank, UPI ID or amount (<code>1,250</code>, <code>&gt;500</code>, <code>&lt;200</code>). Every word must match; results show a count and total.</p>
-<p><strong>Tap a transaction</strong> to open it. You can:</p>
+<p><strong>Tap a transaction</strong> to open its page: the category's tile and the amount at the top, then the details, with <strong>Save</strong> at the bottom (✕ or Back closes it without saving). You can:</p>
 <ul>
-<li><strong>Rename the merchant</strong> (<code>swiggy.upi@axisbank</code> → <code>Swiggy</code>) and <strong>change the category</strong>. Then choose how far it reaches: <em>Only this one</em>, <em>All ₹X payments to/from this name</em> (same amount), or <em>All payments to/from this name, now and in future</em>. Money out and money in are kept apart. "This amount" is for one name used for several things (SBI puts your own name on every transfer between your accounts, so ₹22,846 → <em>Car EMI</em> and ₹3,000 → <em>RD</em> can both be rules); PaiYo suggests it when the name has other amounts.</li>
+<li><strong>Rename the merchant</strong> in <em>Paid to</em> / <em>Received from</em> (<code>swiggy.upi@axisbank</code> → <code>Swiggy</code>) and <strong>change the category</strong> from the grid of usual ones (<em>More</em> shows them all). Then choose how far it reaches under <strong>Apply the category to</strong>: <em>Only this one</em>, <em>All ₹X payments to/from this name</em> (same amount), or <em>All payments to/from this name, now and in future</em>. Money out and money in are kept apart. "This amount" is for one name used for several things (SBI puts your own name on every transfer between your accounts, so ₹22,846 → <em>Car EMI</em> and ₹3,000 → <em>RD</em> can both be rules); PaiYo suggests it when the name has other amounts.</li>
 <li><strong>New category</strong> from the category list (EMI, Car loan, Home loan…); it can have a budget and bills.</li>
 <li><strong>Paid by / Received into</strong>: pick the account or card, including accounts you added by hand.</li>
 <li><strong>Edit amount, date or direction</strong>: corrects this transaction only; the original message stays.</li>
 <li><strong>Note (optional)</strong>.</li>
 <li><strong>Add to bills</strong>: makes a recurring bill from this payment (name, amount, category, payee link and next due date filled in; this payment counts as paid). If it's already part of a bill, the dialog says so and offers <em>Edit bill</em>.</li>
-<li><strong>Not a transaction</strong>: hides it for good; it won't come back on a rescan.</li>
+<li><strong>Not a transaction</strong> (in the ⋮ menu at the top): hides it for good; it won't come back on a rescan.</li>
 <li><strong>Show original message</strong>: the alert text, kept for 30 days and then deleted (the transaction stays).</li>
-<li><strong>Add a transaction</strong> (for cash or anything with no alert).</li>
+<li><strong>Add a transaction</strong> (<strong>+ Add</strong>, for cash or anything with no alert) opens a full page: <strong>Money out / Money in</strong>, a big amount at the top (the keyboard opens on it; sums work), <em>Paid to</em> with names from your own payments, a grid of your usual categories (<em>More</em> for all of them, or a new one), <em>Self transfer</em> / <em>Card bill payment</em>, <strong>Paid by</strong> and the account, the date (<em>Today</em>, tap to change) and a note. <strong>Save</strong> sits at the bottom, above the keyboard while you type.</li>
 </ul>
 <p>Cards that can appear above the list:</p>
 <ul>
@@ -126,8 +131,9 @@
 <li><strong>Allow SMS access</strong> if the permission isn't granted yet. <em>Allow</em> first shows <strong>Let PaiYo read your SMS?</strong> (what's read and what isn't); <em>Allow</em> there opens Android's prompt, <em>Not now</em> leaves it off.</li>
 </ul>
 <h3 id="accounts">Accounts</h3>
+<div class="shotpair"><figure class="shot"><img src="img/accounts.png" alt="Accounts" loading="lazy" onerror="this.parentNode.classList.add('missing')"><figcaption>Accounts</figcaption></figure><figure class="shot"><img src="img/card.png" alt="A card's statement, by bill" loading="lazy" onerror="this.parentNode.classList.add('missing')"><figcaption>A card's statement, by bill</figcaption></figure></div>
 <p>Accounts appear as their alerts arrive; you can also add any by hand. The screen totals <strong>Moved into RDs, deposits and funds this month</strong> and shows the <strong>Net position</strong>.</p>
-<p><strong>Bank accounts, cards and wallets</strong> show a <em>Balance today</em> that starts from the latest SMS balance ("Avl Bal") or the figure you typed, and then follows every later payment and credit, so it stays current between alerts. When a new alert states a different balance, PaiYo asks: <em>Keep</em> PaiYo's figure or <em>Go back to the SMS balance</em> (a difference usually means a missed or doubled transaction). Tap an account to <strong>name it</strong>, set its <strong>type</strong> (Savings, RD, FD, Loan, Credit card, Fund, NPS, Equity…), <strong>type a balance</strong> (used until a newer SMS has one), or <strong>hide it</strong>.</p>
+<p><strong>Bank accounts, cards and wallets</strong> show a <em>Balance today</em> that starts from the latest SMS balance ("Avl Bal") or the figure you typed, and then follows every later payment and credit, so it stays current between alerts. When a new alert states a different balance, PaiYo asks: <em>Keep</em> PaiYo's figure or <em>Go back to the SMS balance</em> (a difference usually means a missed or doubled transaction). Tap a bank account or card for its <strong>statement</strong>, a full page over the app: the budget month's <strong>Money out (debits)</strong> and <strong>Money in (credits)</strong> by category, each with its total and share. Tap a category for its entries (date, payee, amount); swipe or use the arrows to change month; ← or Back returns to Accounts. The list scrolls clear of the navigation bar, so the last category and its entries can always be pulled into view. Tap ✎ there (or tap an account with no statement) to <strong>name it</strong>, set its <strong>type</strong> (Savings, RD, FD, Loan, Credit card, Fund, NPS, Equity…), <strong>type a balance</strong> (used until a newer SMS has one), or <strong>hide it</strong>.</p>
 <p><strong>Credit cards</strong> are drawn as card faces. Enter the card's <strong>total credit limit</strong> to see the amount owed (limit − limit left in the latest card SMS), plus owed · unbilled · limit and the due date. Set the <strong>billing cycle</strong> (bill date and payment due day) and tap the card for its <strong>statement</strong>: <em>By bill</em> (each cycle with spent, refunds, paid and left to pay; the current cycle not yet billed) or <em>By month</em>. It's worked out from your card alerts; the bank's statement also carries any earlier unpaid balance, fees and interest.</p>
 <p><strong>Add an account</strong> — for things with no SMS balance: a car or home loan (enter the outstanding from your statement, link its <strong>EMI category</strong> to see what you've paid since), an FD, an RD, stocks (a typed value), a <strong>mutual fund</strong> or <strong>NPS</strong>.</p>
 <ul>
@@ -138,18 +144,22 @@
 <p><strong>Import a statement</strong> — <em>Mutual fund CAS</em> (the Consolidated Account Statement from CAMS or KFintech, detailed or the one-row-per-folio summary, emailed as a password-protected PDF) or <em>NPS statement</em> (the CRA transaction statement; password is often your PRAN or date of birth). PaiYo shows every holding found (units, NAV, value, cost, folio) before importing; each scheme becomes or updates an account. Re-import a newer statement any time to correct units. Files over 20 MB or 200 pages are refused; if a PDF can't be read, the first lines it saw are shown so you can report it. Demat CAS (NSDL/CDSL) isn't supported.</p>
 <p><strong>Money going into this account</strong> — on an RD, FD, fund or loan, tap <em>Add payments that go into it</em> and pick the payee from your savings-account payments (suggested ones first). Choose <em>Only payments of ₹X</em> when the same name is paid for different things, or <em>Every payment, any amount</em>. The account then shows what moved in this month and in all, and you can tick <em>Don't count them as spending</em> (they become Self Transfer and budgets leave them out).</p>
 <h3 id="budget">Budget</h3>
+<div class="shots"><figure><img src="img/budget.png" alt="Budget" loading="lazy" onerror="this.parentNode.classList.add('missing')"><figcaption>Budget</figcaption></figure><figure><img src="img/budgets-editor.png" alt="Edit budgets" loading="lazy" onerror="this.parentNode.classList.add('missing')"><figcaption>Edit budgets</figcaption></figure><figure><img src="img/calculator.png" alt="Calculator" loading="lazy" onerror="this.parentNode.classList.add('missing')"><figcaption>Calculator</figcaption></figure></div>
 <p>Monthly limits per category, with an <strong>overall budget</strong> for everyday spending. A <strong>By head</strong> card adds the category budgets up under their heads (Food, Beverages and Groceries; Utility &amp; Bills; Travel &amp; Transport; Lifestyle; …) and shows spending against each.</p>
 <ul>
 <li><strong>Budget month</strong> runs from salary day to the day before the next one (the last working day of the previous month, skipping weekends and Delhi gazetted holidays; March pay comes in April). A real credit tagged <em>Salary</em> within 6 days of the expected day starts the month instead. Switch to calendar months under <em>Settings → Budget month</em>.</li>
-<li><strong>Set up budgets / Edit budgets</strong>: <em>Fill empty with suggestions</em> pre-fills from your bills as fixed charges plus the lower side of your usual spending over recent months. Leave a box empty for no budget. Choose <strong>From this month</strong> or <strong>From next month</strong> (next month's changes are listed on the Budget screen with a <em>View</em> link). <em>Clear all</em> empties every box. <em>Set overall to category total</em> sums your everyday suggestions.</li>
+<li><strong>Set up budgets / Edit budgets</strong> opens the <strong>Budgets</strong> page: <strong>From Dec / From Jan</strong> at the top, then an <em>Overall</em> card and a card per group (Fixed, Flexible, Non-monthly) with one row per category: its tile, the suggestion, and a ₹ box (a slider appears under the box you're editing). <strong>Save budgets</strong> is at the bottom; the ⓘ at the top explains the rest. <em>Fill empty with suggestions</em> pre-fills from your bills as fixed charges plus the lower side of your usual spending over recent months. Leave a box empty for no budget. Choose <strong>From this month</strong> or <strong>From next month</strong> (next month's changes are listed on the Budget screen with a <em>View</em> link). <em>Clear all</em> empties every box. <em>Set to the category total</em> sums your everyday budgets.</li>
 <li><strong>Groups</strong>: every budget is <strong>Fixed</strong> (rent, EMIs, SIPs), <strong>Flexible</strong> (day-to-day) or <strong>Non-monthly</strong> (insurance, school fees: entered as a yearly amount; a twelfth goes into a fund each month and payments come out of it, so one big premium doesn't wreck a month). The overall budget covers fixed + flexible only. Tap a budget to change its group.</li>
 <li><strong>Progress</strong>: spent / budget with a bar (amber at 80%, red at 100%), a tick showing how far through the month you are, <em>Day 14 of 31 · 60% spent · running fast/slow</em>, and from day 5 <em>At this rate: ₹X by month end</em>. <em>Spending with no budget</em> and <em>Bills still to pay this month</em> are listed too.</li>
 <li><strong>Roll over</strong> (tap a budget): money left at month end adds to the next; overspending takes away. Non-monthly funds always roll over.</li>
 <li><strong>For this month only / From this month on</strong>: change one budget for one month, or from now on (earlier months keep theirs).</li>
 <li><strong>Rebalance to actual</strong>: sets every fixed and flexible budget of the month on screen to what was actually spent, so nothing shows over or under and nothing rolls over from that month. <em>Undo this month's changes</em> reverses it.</li>
 <li><strong>Alerts</strong>: a notification at 80% and again at 100% of a budget, once each per month, the moment the alert arrives (<em>Settings → Budget alerts</em>).</li>
+<li><strong>Sums in amount boxes</strong>: type <code>1200+800</code> (or <code>2500×3</code>, <code>1500-10%</code>) in any budget box; it shows <em>= 2,000</em> as you type and becomes 2000 when you leave the box. A sum that isn't finished (<em>Finish the sum</em>) keeps <strong>Save</strong> off. The same works in <em>Add a transaction</em> and when correcting an amount. The keypad that opens has + − * / ( ).</li>
+<li><strong>Calculator</strong> (the round calculator button at the bottom right): + − × ÷, %, brackets, the result as you type, <strong>=</strong> to keep a sum on the <em>Earlier</em> tape (tap one to carry on from its result), <strong>Copy result</strong>. Percent works like a shop calculator: <code>1500+10%</code> is 1650.</li>
 </ul>
 <h3 id="bills">Bills</h3>
+<div class="shotpair"><figure class="shot"><img src="img/bills.png" alt="Bills" loading="lazy" onerror="this.parentNode.classList.add('missing')"><figcaption>Bills</figcaption></figure><figure class="shot"><img src="img/add-bill.png" alt="Add a bill" loading="lazy" onerror="this.parentNode.classList.add('missing')"><figcaption>Add a bill</figcaption></figure></div>
 <p>Recurring bills and subscriptions: rent, EMIs, phone, electricity, school fees, the maid.</p>
 <ul>
 <li><strong>Add a bill</strong>: name, amount (or <em>Amount changes each time</em>, for electricity or a card statement), category, how often (monthly, 3-monthly, 6-monthly, yearly), next due date, and <em>Remind me</em> (on the day, or 1/3/7 days before). <strong>Link it to a merchant</strong> from your recent payments and PaiYo ticks it off when that payment's alert arrives within about 12 days of the due date (20 for rarer bills). Leave it unlinked for cash payments and tap <strong>Mark paid</strong> yourself.</li>
@@ -159,8 +169,10 @@
 <li>The Budget screen shows bills still to pay this budget month; the Excel file and live Sheet have a Bills tab.</li>
 </ul>
 <h3 id="summary">Summary</h3>
+<div class="shotpair"><figure class="shot"><img src="img/summary.png" alt="Summary" loading="lazy" onerror="this.parentNode.classList.add('missing')"><figcaption>Summary</figcaption></figure></div>
 <p>Spending for the month on screen: <strong>Where it went</strong> by head, tap a head to see its categories, <strong>Paid by</strong> payment mode, <strong>Top merchants</strong> (with the number of payments to each), and the <strong>last 6 budget months</strong> side by side. Spending leaves out card bill payments and self transfers. To see the payments behind a figure, search for the category or merchant on Transactions.</p>
 <h3 id="settings">Settings</h3>
+<div class="shots"><figure><img src="img/settings-1.png" alt="Budget month · categories" loading="lazy" onerror="this.parentNode.classList.add('missing')"><figcaption>Budget month · categories</figcaption></figure><figure><img src="img/settings-2.png" alt="Appearance · app lock · SMS" loading="lazy" onerror="this.parentNode.classList.add('missing')"><figcaption>Appearance · app lock · SMS</figcaption></figure><figure><img src="img/settings-email.png" alt="Email alerts" loading="lazy" onerror="this.parentNode.classList.add('missing')"><figcaption>Email alerts</figcaption></figure><figure><img src="img/settings-3.png" alt="Drive backup · live Sheet · Excel" loading="lazy" onerror="this.parentNode.classList.add('missing')"><figcaption>Drive backup · live Sheet · Excel</figcaption></figure><figure><img src="img/settings-4.png" alt="SMS or email? · troubleshooting · About" loading="lazy" onerror="this.parentNode.classList.add('missing')"><figcaption>SMS or email? · troubleshooting · About</figcaption></figure></div>
 <p>Each section has a small <strong>ⓘ</strong> that opens a short explanation. In order:</p>
 <table>
 <thead>
@@ -199,8 +211,8 @@
 <td><em>Read payments from UPI apps</em> switch (turning it on first shows <strong>Let PaiYo read UPI app notifications?</strong>; <em>Allow</em> switches it on and opens Android's Notification access screen, <em>Not now</em> leaves it off), <em>Allow notification access</em> (same), <strong>Count app payments against</strong> (a savings account, or <em>No account</em>), the list of apps read.</td>
 </tr>
 <tr>
-<td><strong>Gmail alerts</strong></td>
-<td>Steps for an app password (needs 2-Step Verification on your Google account), <em>Create an app password →</em>, <strong>Gmail address</strong>, <strong>16-letter app password (spaces are fine)</strong>, <strong>Connect</strong> (first shows <strong>Let PaiYo read bank emails in Gmail?</strong>; <em>Allow</em> signs in and syncs) / <em>Save &amp; sync</em>, <em>Disconnect</em>; <strong>Extra alert senders</strong> (domains or addresses of banks PaiYo doesn't know). The app password is stored encrypted on this phone.</td>
+<td><strong>Email alerts</strong></td>
+<td>Pick <strong>Gmail</strong>, <strong>Yahoo Mail</strong> or <strong>Other mailbox</strong>, then follow the steps for an app password (<em>Create an app password →</em> opens Google's or Yahoo's page; Gmail needs 2-Step Verification). Other mailbox also asks for the <strong>Mail server (IMAP)</strong>, e.g. <code>imap.zoho.in</code> (add <code>:port</code> if it isn't 993). Then the address, <strong>App password (spaces are fine)</strong>, <strong>Connect</strong> (first shows <strong>Let PaiYo read bank emails in your mailbox?</strong>; <em>Allow</em> signs in and syncs) / <em>Save &amp; sync</em>, <em>Disconnect</em> (to switch mailbox, disconnect first); <strong>Extra alert senders</strong> (domains or addresses of banks PaiYo doesn't know). The app password is stored encrypted on this phone. If an Other mailbox's server doesn't record whether emails really came from the bank, a line under it says its alerts are listed in Recent alerts but not counted.</td>
 </tr>
 <tr>
 <td><strong>Google Drive backup</strong></td>
@@ -212,7 +224,7 @@
 </tr>
 <tr>
 <td><strong>Excel &amp; background sync</strong></td>
-<td><strong>Export to Excel (.xlsx)</strong>; <strong>Sync every hour</strong> (reads new Gmail and updates the Sheet in the background; SMS are read as they arrive either way); the number of transactions stored.</td>
+<td><strong>Export to Excel (.xlsx)</strong>; <strong>Sync every hour</strong> (reads new email alerts and updates the Sheet in the background; SMS are read as they arrive either way); the number of transactions stored.</td>
 </tr>
 <tr>
 <td><strong>SMS, email or app?</strong></td>
@@ -224,7 +236,7 @@
 </tr>
 <tr>
 <td><strong>About PaiYo</strong></td>
-<td>Name, publisher, version and build, contact email, <strong>Privacy</strong> text, <strong>Send feedback</strong> (opens a pre-filled email with a template and a details footer: version, Android, phone model, last screens, a random report ID), <strong>Send crash reports</strong> (on by default; the error and phone model only).</td>
+<td>Name, publisher, version and build (<em>Version 1.2 (build N)</em>; the build number tells test builds apart), contact email, <strong>Privacy</strong> text, <strong>Send feedback</strong> (opens a pre-filled email with a template and a details footer: version, Android, phone model, last screens, a random report ID), <strong>Send crash reports</strong> (on by default; the error and phone model only).</td>
 </tr>
 </tbody>
 </table>
@@ -239,7 +251,8 @@
 <p><strong>One payment, two alerts.</strong> The same payment reported by SMS and by email (or by a UPI SMS plus an account SMS) is stored once: matched on the UPI reference, or same amount + account within 20 minutes from a different sender, or up to 3 hours apart when the amount has paise, the names match, or they came within 20 minutes. Longer gaps (up to 3 days) are asked about under <em>Same payment?</em>. The copy from your <strong>preferred source</strong> supplies the details: by default UPI → SMS, credit cards → email, money in → email, everything else → whichever comes first. The first copy is recorded at once; when the preferred one arrives, the same transaction takes its details, and names, categories and accounts you've set stay.</p>
 <p><strong>Transfers between your own accounts.</strong> A debit on one account and a credit of the same amount on another, naming the same person, within 30 minutes, are marked <strong>Self Transfer</strong> on both sides, so moving money into your RD isn't income. Tag the debit side (with "this amount") if you want it in a budget.</p>
 <p><strong>Credit-card bills.</strong> When you pay a card bill, the bank's debit and the card's "payment received" are tagged <strong>Card Payment</strong> and left out of spending and income; the individual card purchases are what count. A card that confirms the same payment twice (HDFC sends "received towards your card" on the day and "was credited to your card" a day or two later) is counted once.</p>
-<p><strong>Email.</strong> With Gmail connected, PaiYo searches only mail from bank senders (SBI, SBI Card, HDFC, ICICI, Axis, Kotak, Amex, OneCard, Paytm, PhonePe, <code>*.bank.in</code>, plus any you add), checks the sender is authenticated (DKIM/SPF/DMARC, so a forged "bank" email is ignored) and reads it on the phone. Paytm and PhonePe receipt emails are read too.</p>
+<p><strong>Email.</strong> With a mailbox connected (Gmail, Yahoo Mail or another one over IMAP), PaiYo searches only mail from bank senders (SBI, SBI Card, HDFC, ICICI, Axis, Kotak, Amex, OneCard, Paytm, PhonePe, <code>*.bank.in</code>, plus any you add) in Gmail's All Mail, or elsewhere the inbox and archive, and reads it on the phone. Paytm and PhonePe receipt emails are read too.</p>
+<p>An email counts only if your mail server confirms it really came from the bank (DKIM, SPF or DMARC, recorded by the server at the top of the email), so a forged "bank" email is ignored. Gmail and Yahoo always record this. For another mailbox PaiYo looks at your bank emails: if the server records it on (nearly) all of them, its alerts count like Gmail's; if not, they're listed in <em>Recent alerts</em> as not counted, and your SMS alerts still add those payments. One forged email can't switch this on: it takes at least two bank emails, four in five of them checked.</p>
 <p><strong>Balances.</strong> "Avl Bal" in bank SMS and "Avl Lmt" in card SMS set an account's balance; from then on it follows your transactions (see Accounts).</p>
 <hr />
 <h2 id="5-getting-your-data-out">5. Getting your data out</h2>
@@ -249,19 +262,19 @@
 <hr />
 <h2 id="6-privacy-and-security">6. Privacy and security</h2>
 <ul>
-<li><strong>Asked, not assumed.</strong> Before Android's SMS prompt, Android's Notification access screen and Google's Gmail screen, PaiYo shows what it will read and why; nothing is read until you tap <em>Allow</em>, and <em>Not now</em> leaves the feature off.</li>
-<li><strong>On the phone only.</strong> No PaiYo server or account. Gmail, Drive and the Sheet are your own Google services, used only if you switch them on, with the narrowest access they offer (Gmail through an app password you can delete any time; Drive with <code>drive.file</code>, files PaiYo creates).</li>
+<li><strong>Asked, not assumed.</strong> Before Android's SMS prompt, Android's Notification access screen and connecting a mailbox, PaiYo shows what it will read and why; nothing is read until you tap <em>Allow</em>, and <em>Not now</em> leaves the feature off.</li>
+<li><strong>On the phone only.</strong> No PaiYo server or account. Your mailbox, Drive and the Sheet are your own accounts, used only if you switch them on, with the narrowest access they offer (email through an app password you can delete any time; Drive with <code>drive.file</code>, files PaiYo creates).</li>
 <li><strong>UPI app notifications</strong> (off unless you switch it on). Android's Notification access could show PaiYo every notification; PaiYo reads only those from the UPI apps listed in Settings and discards everything else unread. The notification text is kept 30 days like an SMS, then deleted.</li>
 <li><strong>Fund prices and lists</strong> come from public sources (AMFI, mfapi.in, npsnav.in); PaiYo only downloads from them and sends none of your data.</li>
 <li><strong>SMS.</strong> Only bank and business alerts with an amount are kept; personal SMS are never stored and OTP text is never stored. The alert text itself is deleted after <strong>30 days</strong>; the transaction stays.</li>
 <li><strong>Encrypted database.</strong> The database is encrypted (SQLCipher) with a key held in the phone's Android Keystore. <strong>App lock</strong> adds your fingerprint or screen lock and hides PaiYo's screens from recent apps and screenshots.</li>
-<li><strong>Encrypted backups</strong> with your passphrase; <strong>HTTPS only</strong> for every connection, and the app-password route checks it is really talking to Gmail's server; release builds keep no logs.</li>
+<li><strong>Encrypted backups</strong> with your passphrase; <strong>HTTPS only</strong> for every connection, and the app-password route checks it is really talking to your mail server (its certificate must match the server's name); release builds keep no logs.</li>
 <li><strong>Forged alerts.</strong> Emails must pass DKIM/SPF/DMARC, and a forged one is given almost no work (its text is cut short before anything reads it); SMS from a header PaiYo doesn't know as a bank's (one that starts with a bank's name or ends in BK, BNK, BANK, CRD, CARD or UPI) is held until you allow it; absurd amounts are rejected.</li>
 <li><strong>Crash reports</strong> (optional, on by default): the error and phone model, never transactions or messages. A random report ID in <em>About</em> lets you quote a crash in feedback.</li>
 <li><strong>Reporting a format</strong> blanks account numbers, references, phones, UPI IDs and (optionally) names before anything is shared, and shows you the text first.</li>
 <li><code>allowBackup</code> is off, so nothing goes into Google's Android backup. Uninstalling removes all stored data; your Sheet, Excel files and Drive backups are yours to keep or delete.</li>
 </ul>
-<p>Public privacy policy: https://paiyo.thevoltdesk.in/privacy.html</p>
+<p>Full details: the <a href="privacy.html">privacy policy</a>.</p>
 <hr />
 <h2 id="7-faqs">7. FAQs</h2>
 <p><strong>A payment didn't show up.</strong> <em>Settings → Missing a transaction? → Recent alerts</em> says what happened to each alert (skipped and why, already there, a copy of another). If the alert isn't listed, tap <em>Rescan SMS and email</em>. If it's listed as <em>Not read as a payment</em>, tap <strong>Report this format</strong>: the blanked text reaches the developer and the format is added. For a new bank header, answer the <strong>New sender</strong> card on Transactions.</p>
@@ -277,15 +290,15 @@
 <p><strong>Can I set next month's budget now?</strong> Yes: <em>Edit budgets → From next month</em>.</p>
 <p><strong>I pay a bill in cash.</strong> Add the bill unlinked and tap <em>Mark paid</em> each time.</p>
 <p><strong>Nothing updates in the background.</strong> Check <em>Settings → Sync every hour</em> is on, and that Android isn't restricting PaiYo's battery use. SMS are read as they arrive regardless.</p>
-<p><strong>Can I use Yahoo / Outlook mail?</strong> Not yet: email alerts are Gmail-only today. Yahoo and other IMAP mailboxes are planned; Outlook isn't.</p>
-<p><strong>Does PaiYo see my Google password or my whole Drive?</strong> No. For Gmail it uses an app password you create just for PaiYo, never your Google password; delete it at myaccount.google.com/apppasswords to cut access. For Drive, <em>Connect Google Drive</em> gives it access only to <em>files it created</em>; revoke that from your Google account's security page.</p>
+<p><strong>Can I use Yahoo / Outlook mail?</strong> Yahoo Mail, yes: <em>Settings → Email alerts → Yahoo Mail</em>, with an app password from Yahoo's Account security. Other mailboxes that offer IMAP with an app password (Zoho, Rediffmail, your own domain) work through <strong>Other mailbox</strong>. Outlook/Hotmail doesn't: Microsoft is ending app passwords for IMAP.</p>
+<p><strong>My Other mailbox says its alerts aren't counted. Why?</strong> Its server doesn't record whether an email really came from the bank, so PaiYo can't tell a real alert from a forged one. The alerts are listed in <em>Recent alerts</em>; your SMS alerts still add the payments.</p>
+<p><strong>Does PaiYo see my Google password or my whole Drive?</strong> No. For Gmail (and Yahoo) it uses an app password you create just for PaiYo, never your account password; delete it at myaccount.google.com/apppasswords (or Yahoo's Account security) to cut access. For Drive, <em>Connect Google Drive</em> gives it access only to <em>files it created</em>; revoke that from your Google account's security page.</p>
 <p><strong>Where did <em>Sign in with Google</em> for Gmail go?</strong> Google now requires every app that reads Gmail through sign-in to pass a paid security assessment every year, even apps like PaiYo that keep everything on the phone. PaiYo uses an app password instead, which Gmail has long supported. If you connected with Sign in with Google before, PaiYo asks you once to reconnect: <em>Settings → Gmail alerts</em>. You can remove the old access at myaccount.google.com/connections.</p>
 <p><strong>I forgot my backup passphrase.</strong> The backup can't be opened; make a new backup with a new passphrase (<em>Change passphrase</em>) while the data is still on the phone.</p>
 <p><strong>Why does the launch screen stay indigo when I change the theme?</strong> Android draws it before the app starts, so it can't follow the theme.</p>
 <p><strong>Screenshots come out black.</strong> App lock is on, which hides PaiYo's screens from screenshots and recent apps. Turn it off briefly to take one.</p>
 <p><strong>Where do I send feedback or a bug?</strong> <em>Settings → About PaiYo → Send feedback</em> (a pre-filled email to app.paiyo@thevoltdesk.in), or email directly. Crashes are reported automatically if <em>Send crash reports</em> is on.</p>
 <p><strong>Is my data gone if I uninstall?</strong> Yes, unless you have a Drive backup or an exported Excel file. Back up first.</p>
-<hr />
 <hr />
 <nav class="dock"><a href="#home">Home</a><a href="#transactions">Transactions</a><a href="#accounts">Accounts</a><a href="#budget">Budget</a><a href="#bills">Bills</a><a href="#summary">Summary</a><a href="#settings">Settings</a><a href="#7-faqs">FAQs</a></nav>
 </main>

@@ -32,12 +32,13 @@ SHOTS = [
     ('first-run', 'after-heading', strip([('welcome', 'Welcome'), ('privacy', 'Your data stays with you'), ('sms-access', 'Allow SMS access')])),
     ('home', 'after-heading', floats([('home', 'Home')])),
     ('home', 'after-table', strip([('home-charts-1', 'Where it went · how you paid'), ('home-charts-2', 'Monthly average · this month vs last')])),
-    ('transactions', 'after-heading', floats([('transactions', 'Transactions'), ('money-in', 'Filtered to money in')])),
+    ('transactions', 'after-heading', strip([('transactions', 'Transactions'), ('money-in', 'Filtered to money in'),
+                                             ('add-transaction', 'Add a transaction'), ('transaction', "A transaction's page")])),
     ('accounts', 'after-heading', floats([('accounts', 'Accounts'), ('card', "A card's statement, by bill")])),
-    ('budget', 'after-heading', floats([('budget', 'Budget'), ('budgets-editor', 'Edit budgets')])),
+    ('budget', 'after-heading', strip([('budget', 'Budget'), ('budgets-editor', 'Edit budgets'), ('calculator', 'Calculator')])),
     ('bills', 'after-heading', floats([('bills', 'Bills'), ('add-bill', 'Add a bill')])),
     ('summary', 'after-heading', floats([('summary', 'Summary')])),
-    ('settings', 'after-heading', strip([('settings-1', 'Budget month · categories'), ('settings-2', 'Appearance · app lock · SMS'),
+    ('settings', 'after-heading', strip([('settings-1', 'Budget month · categories'), ('settings-2', 'Appearance · app lock · SMS'), ('settings-email', 'Email alerts'),
                                          ('settings-3', 'Drive backup · live Sheet · Excel'), ('settings-4', 'SMS or email? · troubleshooting · About')])),
 ]
 for hid, where, html in SHOTS:
