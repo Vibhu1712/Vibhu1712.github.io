@@ -1,0 +1,684 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-09T00:53:22+00:00",
+  "title": "Design System: PaiYo",
+  "extensions": {
+    "colorMeta": {
+      "primary": {
+        "role": "primary",
+        "displayName": "PaiYo Indigo",
+        "canonical": "#3629B7",
+        "oklch": "oklch(40.8% 0.209 275.9)",
+        "tonalRamp": [
+          "#060429",
+          "#1A1565",
+          "#3229A8",
+          "#4D4DDA",
+          "#6C76FE",
+          "#98A6FF",
+          "#C4CEFF",
+          "#EAEEFE"
+        ]
+      },
+      "primary-deep": {
+        "role": "primary",
+        "displayName": "Pressed Indigo",
+        "canonical": "#281C9D",
+        "oklch": "oklch(35.4% 0.193 274.4)",
+        "tonalRamp": [
+          "#050527",
+          "#191961",
+          "#2F2FA1",
+          "#4A52D2",
+          "#6979FB",
+          "#96A7FE",
+          "#C3CEFE",
+          "#EAEEFE"
+        ]
+      },
+      "primary-soft": {
+        "role": "primary",
+        "displayName": "Soft Indigo",
+        "canonical": "#5655B9",
+        "oklch": "oklch(50.4% 0.154 279.8)",
+        "tonalRamp": [
+          "#080721",
+          "#1F1C54",
+          "#3A358E",
+          "#5757BB",
+          "#787BE3",
+          "#9EA4FD",
+          "#C7CDFE",
+          "#EBEDFE"
+        ]
+      },
+      "primary-mist": {
+        "role": "primary",
+        "displayName": "Indigo Mist",
+        "canonical": "#A8A3D7",
+        "oklch": "oklch(73.8% 0.075 288.8)",
+        "tonalRamp": [
+          "#0B0916",
+          "#26223C",
+          "#443E68",
+          "#645F8E",
+          "#8782B4",
+          "#ACA8D3",
+          "#CFCDEC",
+          "#EDECFE"
+        ]
+      },
+      "on-band-hover": {
+        "role": "primary",
+        "displayName": "Band Hover Lavender",
+        "canonical": "#E7E5F7",
+        "oklch": "oklch(92.9% 0.024 291.0)",
+        "tonalRamp": [
+          "#0B0B0F",
+          "#26252E",
+          "#454350",
+          "#666473",
+          "#898797",
+          "#AEACBA",
+          "#D1D0DA",
+          "#EEEEF4"
+        ]
+      },
+      "tint": {
+        "role": "neutral",
+        "displayName": "Indigo Tint",
+        "canonical": "#F2F1F9",
+        "oklch": "oklch(96.1% 0.011 292.0)",
+        "tonalRamp": [
+          "#0B0B0D",
+          "#26262A",
+          "#45444A",
+          "#66656C",
+          "#89888F",
+          "#AEADB3",
+          "#D1D0D5",
+          "#EEEEF1"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "#FFFFFF",
+        "oklch": "oklch(100.0% 0.000 89.9)",
+        "tonalRamp": [
+          "#0B0B0B",
+          "#262626",
+          "#454545",
+          "#666666",
+          "#898989",
+          "#AEAEAE",
+          "#D1D1D1",
+          "#EEEEEE"
+        ]
+      },
+      "heading": {
+        "role": "neutral",
+        "displayName": "Heading Graphite",
+        "canonical": "#26262B",
+        "oklch": "oklch(27.1% 0.009 285.8)",
+        "tonalRamp": [
+          "#0B0B0C",
+          "#262629",
+          "#444449",
+          "#65656B",
+          "#88888F",
+          "#ADADB3",
+          "#D0D0D4",
+          "#EEEEF1"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#343434",
+        "oklch": "oklch(32.5% 0.000 89.9)",
+        "tonalRamp": [
+          "#0B0B0B",
+          "#262626",
+          "#454545",
+          "#666666",
+          "#898989",
+          "#AEAEAE",
+          "#D1D1D1",
+          "#EEEEEE"
+        ]
+      },
+      "mute": {
+        "role": "neutral",
+        "displayName": "Muted Slate",
+        "canonical": "#5F5F69",
+        "oklch": "oklch(48.9% 0.016 285.8)",
+        "tonalRamp": [
+          "#0B0B0D",
+          "#26262B",
+          "#44444D",
+          "#65656F",
+          "#888893",
+          "#ADADB6",
+          "#D0D0D7",
+          "#EEEEF2"
+        ]
+      },
+      "hairline": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#E6E5F0",
+        "oklch": "oklch(92.6% 0.015 290.3)",
+        "tonalRamp": [
+          "#0B0B0D",
+          "#26262B",
+          "#45444C",
+          "#66656E",
+          "#898892",
+          "#ADADB5",
+          "#D1D0D6",
+          "#EEEEF2"
+        ]
+      },
+      "bezel": {
+        "role": "neutral",
+        "displayName": "Bezel",
+        "canonical": "#111114",
+        "oklch": "oklch(17.9% 0.006 285.8)",
+        "tonalRamp": [
+          "#0B0B0C",
+          "#262628",
+          "#454548",
+          "#666669",
+          "#89898D",
+          "#ADADB1",
+          "#D1D1D3",
+          "#EEEEF0"
+        ]
+      },
+      "category-indigo": {
+        "role": "secondary",
+        "displayName": "Category Indigo",
+        "canonical": "#5655B9",
+        "oklch": "oklch(50.4% 0.154 279.8)",
+        "tonalRamp": [
+          "#080721",
+          "#1F1C54",
+          "#3A358E",
+          "#5757BB",
+          "#787BE3",
+          "#9EA4FD",
+          "#C7CDFE",
+          "#EBEDFE"
+        ]
+      },
+      "category-saffron": {
+        "role": "secondary",
+        "displayName": "Category Saffron",
+        "canonical": "#EE6416",
+        "oklch": "oklch(66.8% 0.188 43.8)",
+        "tonalRamp": [
+          "#1A0400",
+          "#441601",
+          "#742B01",
+          "#A84203",
+          "#DF5902",
+          "#FD8A56",
+          "#FFC1A7",
+          "#FFE9E0"
+        ]
+      },
+      "category-green": {
+        "role": "secondary",
+        "displayName": "Category Green",
+        "canonical": "#16A274",
+        "oklch": "oklch(63.3% 0.131 163.8)",
+        "tonalRamp": [
+          "#000F08",
+          "#002F1F",
+          "#025239",
+          "#017955",
+          "#14A173",
+          "#66C49B",
+          "#A4E1C4",
+          "#D3F9E6"
+        ]
+      },
+      "category-mustard": {
+        "role": "secondary",
+        "displayName": "Category Mustard",
+        "canonical": "#C98A00",
+        "oklch": "oklch(67.9% 0.142 76.5)",
+        "tonalRamp": [
+          "#130900",
+          "#362200",
+          "#5D3E01",
+          "#885C01",
+          "#B57D07",
+          "#D8A351",
+          "#F0CB95",
+          "#FEECD1"
+        ]
+      },
+      "category-rose": {
+        "role": "secondary",
+        "displayName": "Category Rose",
+        "canonical": "#E0405F",
+        "oklch": "oklch(61.3% 0.196 14.1)",
+        "tonalRamp": [
+          "#1F0004",
+          "#4E0116",
+          "#83022A",
+          "#BB1242",
+          "#E64664",
+          "#FF8290",
+          "#FEBDC2",
+          "#FEE9EA"
+        ]
+      },
+      "category-blue": {
+        "role": "secondary",
+        "displayName": "Category Blue",
+        "canonical": "#1A7FE0",
+        "oklch": "oklch(59.4% 0.171 252.9)",
+        "tonalRamp": [
+          "#000B1E",
+          "#00264D",
+          "#004582",
+          "#0466BB",
+          "#2A8AEC",
+          "#6EB2FF",
+          "#B1D4FE",
+          "#E4F0FE"
+        ]
+      },
+      "dark-band": {
+        "role": "primary",
+        "displayName": "Midnight Indigo (dark)",
+        "canonical": "#16123A",
+        "oklch": "oklch(21.5% 0.074 282.7)",
+        "tonalRamp": [
+          "#0A0A16",
+          "#23233D",
+          "#404069",
+          "#606090",
+          "#8284B5",
+          "#A8AAD5",
+          "#CCCEED",
+          "#ECEDFF"
+        ]
+      },
+      "dark-accent": {
+        "role": "primary",
+        "displayName": "Lifted Lavender (dark)",
+        "canonical": "#B4AEF0",
+        "oklch": "oklch(78.0% 0.093 288.2)",
+        "tonalRamp": [
+          "#0B0918",
+          "#252142",
+          "#433C70",
+          "#645D98",
+          "#8680BF",
+          "#ABA7DD",
+          "#CFCCF3",
+          "#EDECFF"
+        ]
+      },
+      "dark-accent-hover": {
+        "role": "primary",
+        "displayName": "Pale Lavender (dark)",
+        "canonical": "#CDC8F6",
+        "oklch": "oklch(85.2% 0.064 290.0)",
+        "tonalRamp": [
+          "#0B0914",
+          "#262339",
+          "#443F62",
+          "#656088",
+          "#8883AE",
+          "#ADA9CE",
+          "#D0CEE8",
+          "#EEECFD"
+        ]
+      },
+      "dark-bg": {
+        "role": "neutral",
+        "displayName": "True Black (dark)",
+        "canonical": "#000000",
+        "oklch": "oklch(0.0% 0.000 0.0)",
+        "tonalRamp": [
+          "#0B0B0B",
+          "#262626",
+          "#454545",
+          "#666666",
+          "#898989",
+          "#AEAEAE",
+          "#D1D1D1",
+          "#EEEEEE"
+        ]
+      },
+      "dark-tint": {
+        "role": "neutral",
+        "displayName": "Near Black (dark)",
+        "canonical": "#0E0E14",
+        "oklch": "oklch(16.7% 0.012 285.0)",
+        "tonalRamp": [
+          "#0B0B0D",
+          "#26262A",
+          "#44444B",
+          "#65656D",
+          "#888891",
+          "#ADADB4",
+          "#D0D0D5",
+          "#EEEEF1"
+        ]
+      },
+      "dark-card": {
+        "role": "neutral",
+        "displayName": "Charcoal Card (dark)",
+        "canonical": "#15151D",
+        "oklch": "oklch(20.0% 0.016 284.9)",
+        "tonalRamp": [
+          "#0B0B0D",
+          "#26262B",
+          "#44444D",
+          "#65656F",
+          "#888893",
+          "#ADADB6",
+          "#D0D0D7",
+          "#EEEEF2"
+        ]
+      },
+      "dark-heading": {
+        "role": "neutral",
+        "displayName": "Heading (dark)",
+        "canonical": "#F4F4F6",
+        "oklch": "oklch(96.8% 0.003 286.4)",
+        "tonalRamp": [
+          "#0B0B0B",
+          "#262627",
+          "#454546",
+          "#666667",
+          "#89898B",
+          "#AEAEAF",
+          "#D1D1D2",
+          "#EEEEEF"
+        ]
+      },
+      "dark-ink": {
+        "role": "neutral",
+        "displayName": "Ink (dark)",
+        "canonical": "#ECECEC",
+        "oklch": "oklch(94.3% 0.000 89.9)",
+        "tonalRamp": [
+          "#0B0B0B",
+          "#262626",
+          "#454545",
+          "#666666",
+          "#898989",
+          "#AEAEAE",
+          "#D1D1D1",
+          "#EEEEEE"
+        ]
+      },
+      "dark-mute": {
+        "role": "neutral",
+        "displayName": "Muted (dark)",
+        "canonical": "#A3A3AD",
+        "oklch": "oklch(71.9% 0.014 286.0)",
+        "tonalRamp": [
+          "#0B0B0D",
+          "#26262B",
+          "#44444C",
+          "#65656E",
+          "#888892",
+          "#ADADB5",
+          "#D0D0D6",
+          "#EEEEF2"
+        ]
+      },
+      "dark-hairline": {
+        "role": "neutral",
+        "displayName": "Hairline (dark)",
+        "canonical": "#2A2A33",
+        "oklch": "oklch(28.9% 0.016 285.3)",
+        "tonalRamp": [
+          "#0B0B0E",
+          "#26262B",
+          "#44444D",
+          "#65656F",
+          "#888893",
+          "#ADADB6",
+          "#D0D0D7",
+          "#EEEEF2"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Home hero line only, white on the band."
+      },
+      "page-title": {
+        "displayName": "Page title",
+        "purpose": "Guide and privacy titles on the band."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Home section headings."
+      },
+      "reading-headline": {
+        "displayName": "Reading headline",
+        "purpose": "h2 in guide and privacy text; h3 19px, h4 16px."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Card, tile and list-row titles."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Hero paragraph; section intros use 17px muted."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text."
+      },
+      "body-small": {
+        "displayName": "Body small",
+        "purpose": "Card and row body copy."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Nav pills 14px, dock links 13px, captions and notes 14px."
+      },
+      "mono": {
+        "displayName": "Mono",
+        "purpose": "Inline code in the guide."
+      }
+    },
+    "shadows": [
+      {
+        "name": "card-lift",
+        "value": "0 1px 2px rgba(54,41,183,.05), 0 6px 28px rgba(54,41,183,.08)",
+        "dark": "0 1px 2px rgba(0,0,0,.6), 0 6px 28px rgba(0,0,0,.5)",
+        "purpose": "Every card and feature tile."
+      },
+      {
+        "name": "screenshot-drop",
+        "value": "0 12px 28px rgba(0,0,0,.16)",
+        "dark": "0 12px 30px rgba(0,0,0,.6)",
+        "purpose": "Phone-bezel screenshots."
+      },
+      {
+        "name": "hero-phone",
+        "value": "0 2px 6px rgba(0,0,0,.22), 0 28px 56px rgba(0,0,0,.3)",
+        "purpose": "The hero phone frame."
+      },
+      {
+        "name": "dock-float",
+        "value": "0 8px 28px rgba(54,41,183,.16)",
+        "dark": "0 8px 28px rgba(0,0,0,.5)",
+        "purpose": "Floating dock, over 92% white (dark: rgba(22,18,58,.9)) with 12px backdrop blur."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out-expo",
+        "value": "cubic-bezier(.16,1,.3,1)",
+        "purpose": "Hero phone rise (translateY 22px to 0, 1.1s)."
+      },
+      {
+        "name": "state-transition",
+        "value": "0.15s",
+        "purpose": "Background, colour and border changes on buttons, nav pills and dock links."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "prefers-reduced-motion: reduce",
+        "purpose": "Disables smooth scroll, all transitions and animations."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "phone",
+        "value": "425px",
+        "purpose": "Full-width hero buttons, smaller shots, dock scroll-snap and right-edge fade."
+      },
+      {
+        "name": "tablet",
+        "value": "860px",
+        "purpose": "Hero stacks, 240px phone, 60px sections, guide shot pair unfloats."
+      }
+    ],
+    "focus": {
+      "value": "2px solid var(--link); outline-offset 3px; border-radius 6px",
+      "onBand": "outline-color #fff"
+    }
+  },
+  "components": [
+    {
+      "name": "Primary Pill Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Indigo pill for actions on white surfaces.",
+      "html": "<button class=\"ds-btn\">Read the guide</button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 26px;border-radius:999px;font-family:Poppins,system-ui,sans-serif;font-weight:500;font-size:16px;line-height:1.2;background:#3629B7;color:#fff;border:1px solid transparent;cursor:pointer;transition:background .15s,color .15s,border-color .15s}.ds-btn:hover{background:#281C9D}.ds-btn:focus-visible{outline:2px solid #3629B7;outline-offset:3px}"
+    },
+    {
+      "name": "Band Buttons",
+      "kind": "button",
+      "refersTo": "button-on-band",
+      "description": "White install pill and ghost pill on the indigo app bar.",
+      "html": "<div class=\"ds-band\"><button class=\"ds-btn-w\">Get it on Google Play</button><button class=\"ds-btn-g\">Read the guide</button></div>",
+      "css": ".ds-band{background:#3629B7;padding:24px;display:flex;gap:10px;flex-wrap:wrap;border-radius:16px}.ds-btn-w,.ds-btn-g{min-height:48px;padding:12px 26px;border-radius:999px;font-family:Poppins,system-ui,sans-serif;font-size:16px;line-height:1.2;cursor:pointer;transition:background .15s,border-color .15s}.ds-btn-w{background:#fff;color:#3629B7;font-weight:600;border:1px solid transparent}.ds-btn-w:hover{background:#E7E5F7}.ds-btn-g{background:transparent;color:#fff;font-weight:500;border:1px solid rgba(255,255,255,.55)}.ds-btn-g:hover{background:rgba(255,255,255,.12);border-color:#fff}.ds-btn-w:focus-visible,.ds-btn-g:focus-visible{outline:2px solid #fff;outline-offset:3px}"
+    },
+    {
+      "name": "Feature Tile",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "White 16px card with hairline, soft indigo shadow and a category icon tile.",
+      "html": "<div class=\"ds-tile\"><div class=\"ds-ic\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M16.53 11.06 15.47 10l-4.88 4.88-2.12-2.12-1.06 1.06L10.59 17l5.94-5.94zM19 3h-1V1h-2v2H8V1H6v2H5c-1.11 0-1.99.9-1.99 2L3 19c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V8h14v11z\"/></svg></div><b>Bills that tick themselves</b><p>Ticked off when the payment alert arrives, reminded before they're due.</p></div>",
+      "css": ".ds-tile{max-width:320px;background:#fff;border:1px solid #E6E5F0;border-radius:16px;padding:24px 24px 26px;box-shadow:0 1px 2px rgba(54,41,183,.05),0 6px 28px rgba(54,41,183,.08);font-family:Poppins,system-ui,sans-serif}.ds-ic{width:44px;height:44px;border-radius:12px;background:#16A274;display:flex;align-items:center;justify-content:center;margin-bottom:18px}.ds-ic svg{width:24px;height:24px;fill:#fff}.ds-tile b{display:block;font-size:17px;line-height:1.35;color:#26262B;margin-bottom:6px;font-weight:600}.ds-tile p{margin:0;font-size:15px;line-height:1.65;color:#5F5F69}"
+    },
+    {
+      "name": "App Bar and Rising Sheet",
+      "kind": "nav",
+      "refersTo": "nav-pill",
+      "description": "Solid indigo bar with brand and pill nav, closed by the 28px rounded white sheet.",
+      "html": "<div class=\"ds-bar\"><nav class=\"ds-top\"><span class=\"ds-brand\"><i class=\"ds-coin\"></i>PaiYo</span><a href=\"#\" class=\"on\">Home</a><a href=\"#\">Guide</a><a href=\"#\">Privacy</a></nav></div><div class=\"ds-sheet\">Sheet content</div>",
+      "css": ".ds-bar{background:#3629B7;padding:0 20px 56px;font-family:Poppins,system-ui,sans-serif}.ds-top{display:flex;align-items:center;gap:4px;min-height:68px}.ds-brand{color:#fff;font-size:20px;font-weight:600;margin-right:auto;display:flex;align-items:center;gap:10px}.ds-coin{width:30px;height:30px;border-radius:8px;background:#281C9D;display:inline-block}.ds-top a{color:rgba(255,255,255,.84);text-decoration:none;padding:8px 16px;border-radius:999px;font-size:14px;font-weight:500;transition:background .15s,color .15s}.ds-top a:hover,.ds-top a.on{color:#fff;background:rgba(255,255,255,.14)}.ds-top a:focus-visible{outline:2px solid #fff;outline-offset:3px}.ds-sheet{position:relative;margin-top:-28px;background:#fff;border-radius:28px 28px 0 0;padding:28px 20px;font-family:Poppins,system-ui,sans-serif;color:#343434}"
+    },
+    {
+      "name": "Floating Dock",
+      "kind": "nav",
+      "refersTo": "dock-link",
+      "description": "The app's floating text dock, used as sticky section navigation.",
+      "html": "<nav class=\"ds-dock\"><a href=\"#\">Home</a><a href=\"#\">Transactions</a><a href=\"#\">Accounts</a><a href=\"#\">Budget</a><a href=\"#\">Bills</a></nav>",
+      "css": ".ds-dock{display:flex;gap:2px;width:max-content;max-width:calc(100% - 24px);padding:6px;border-radius:999px;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border:1px solid rgba(54,41,183,.22);box-shadow:0 8px 28px rgba(54,41,183,.16);overflow-x:auto;font-family:Poppins,system-ui,sans-serif}.ds-dock a{text-decoration:none;color:#343434;font-size:13px;font-weight:500;padding:9px 14px;border-radius:999px;white-space:nowrap;transition:background .15s,color .15s}.ds-dock a:hover{background:#F2F1F9;color:#3629B7}.ds-dock a:focus-visible{outline:2px solid #3629B7;outline-offset:3px}"
+    },
+    {
+      "name": "Screenshot Frame",
+      "kind": "custom",
+      "description": "Real app screenshot in a 6px bezel with 28px corners, captioned below.",
+      "html": "<figure class=\"ds-shot\"><div class=\"ds-screen\"></div><figcaption>Transactions</figcaption></figure>",
+      "css": ".ds-shot{margin:0;width:160px;font-family:Poppins,system-ui,sans-serif}.ds-screen{width:160px;height:346px;border-radius:28px;border:6px solid #111114;background:#F2F1F9;box-shadow:0 12px 28px rgba(0,0,0,.16);box-sizing:border-box}.ds-shot figcaption{font-size:14px;color:#5F5F69;text-align:center;margin-top:12px}"
+    },
+    {
+      "name": "Reading Table and Code",
+      "kind": "custom",
+      "refersTo": "code-inline",
+      "description": "Guide table with hairline rules and tint header; inline code on tint.",
+      "html": "<div class=\"ds-read\"><table><tr><th>Setting</th><th>Default</th></tr><tr><td>Pay day</td><td><code>1</code></td></tr><tr><td>Budget alert</td><td><code>80%</code></td></tr></table></div>",
+      "css": ".ds-read{font-family:Poppins,system-ui,sans-serif;color:#343434;max-width:700px}.ds-read table{border-collapse:collapse;width:100%;font-size:14.5px}.ds-read th,.ds-read td{border-bottom:1px solid #E6E5F0;padding:11px 14px;text-align:left;vertical-align:top}.ds-read th{font-weight:600;color:#26262B;background:#F2F1F9}.ds-read td{font-variant-numeric:tabular-nums}.ds-read code{font-family:ui-monospace,'Cascadia Mono',Menlo,Consolas,monospace;background:#F2F1F9;padding:2px 6px;border-radius:6px;font-size:.86em}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The App, Opened Wide",
+    "overview": "The site is the PaiYo Android app's own look carried to the web, so a visitor coming from the Play listing or from the app sees one product. Every page opens on the app's solid indigo app bar; a white sheet with rounded top corners rises over the bar's foot exactly as the app's screens do; content sits on white cards with a hairline and a soft indigo-tinted shadow; alternate sections sit on a pale indigo tint. Poppins carries everything, at the app's calm, moderate sizes. The tokens are the app's Kit (`Theme.kt`) re-used, not reinterpreted.\n\nThe register is plain and trustworthy rather than launch-page loud. One accent (PaiYo indigo) does all the work; colour beyond it appears only in the app's category icon tiles. The site shows the app itself: real screenshots in phone bezels, in strips that run off the window edge so the row reads as more to scroll. The app's floating dock becomes the page's section navigator.\n\nThis system replaced the site's undocumented 25 Nov 2026 look (black full-width bands, 104px Poppins headlines, Inter body). That look, and the gradient-hero fintech template, are the anti-references.",
+    "keyCharacteristics": [
+      "Solid indigo app bar at the top of every page, closed by a white sheet with a 28px rounded top.",
+      "White 16px cards, hairline border, soft indigo shadow; tint sections alternate with white.",
+      "Poppins 400/500/600 only; headlines balanced, never above 58px.",
+      "Pills for every action and nav item; indigo on white, white on indigo.",
+      "Category-colour icon tiles carrying drawn SVG icons.",
+      "Phone-bezel screenshots in horizontal strips that bleed to the window edge.",
+      "The app's floating text dock as sticky section navigation.",
+      "Dark mode is the app's: true black page, deep indigo bar, lifted lavender accent."
+    ],
+    "rules": [
+      {
+        "name": "The One Accent Rule",
+        "body": "PaiYo indigo (lavender in dark) is the only accent. Colour beyond it lives only in category icon tiles.",
+        "section": "colors"
+      },
+      {
+        "name": "The Solid Fill Rule",
+        "body": "Every colour is a flat fill. No decorative gradients anywhere; the one gradient in the build is the mask that fades the dock's right edge on phones, a scroll cue, not a fill.",
+        "section": "colors"
+      },
+      {
+        "name": "The Three Weights Rule",
+        "body": "Poppins 400, 500 and 600 only. Nothing heavier, and no second family except monospace for code.",
+        "section": "typography"
+      },
+      {
+        "name": "The Calm Headline Rule",
+        "body": "The largest type anywhere is the 58px hero line. No oversized display type.",
+        "section": "typography"
+      },
+      {
+        "name": "The Bleed Strip Rule",
+        "body": "Screenshot rows run to the window's right edge; they are never boxed inside the wrap.",
+        "section": "layout"
+      },
+      {
+        "name": "The Soft Indigo Shadow Rule",
+        "body": "Card shadows are diffuse and indigo-tinted. No hard offset shadows.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Rising Sheet Rule",
+        "body": "Every page's band is closed by a white (black in dark) sheet with 28px rounded top corners, pulled up 28px over it. Square-edged band endings are off-system.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "Do open every page on the solid indigo app bar and close it with the 28px rounded white sheet.",
+      "Do take colours from the app's Kit and set them through the custom properties, so dark mode follows automatically.",
+      "Do put content on white 16px cards with a hairline and the soft indigo card-lift shadow, and alternate home sections with the #F2F1F9 tint.",
+      "Do use pills for every action: indigo on white surfaces, white with indigo text on the band.",
+      "Do draw icons as inline SVG on category-colour tiles.",
+      "Do show the app through real screenshots in phone bezels, in strips that run to the window edge.",
+      "Do keep reading text in the 700px column with hairline tables, tint code and the tint contents box.",
+      "Do honour `prefers-reduced-motion`: smooth scrolling, transitions and the phone's rise all switch off."
+    ],
+    "donts": [
+      "Don't put a label, kicker or eyebrow above a heading.",
+      "Don't use glyph or emoji icons, or icon fonts; icons are drawn SVG.",
+      "Don't use gradient fills on backgrounds, buttons, text or cards.",
+      "Don't use Inter, or any family besides Poppins (monospace for code only).",
+      "Don't bring back the 25 Nov look: black full-width bands and 104px headlines.",
+      "Don't add a second accent colour or use category colours outside icon tiles.",
+      "Don't use hard offset shadows or heavy borders on cards."
+    ]
+  }
+}
