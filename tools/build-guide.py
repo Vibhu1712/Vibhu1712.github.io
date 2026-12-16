@@ -63,9 +63,9 @@ page = f'''<!doctype html>
 <meta name="theme-color" content="#3629B7"><meta name="theme-color" content="#16123A" media="(prefers-color-scheme: dark)">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="icon" href="img/icon-32.png"><link rel="apple-touch-icon" href="img/icon-192.png"><link rel="stylesheet" href="style.css"></head>
+<link rel="icon" href="img/icon-32.png?v=1.3"><link rel="apple-touch-icon" href="img/icon-192.png?v=1.3"><link rel="stylesheet" href="style.css"></head>
 <body>
-<header class="band"><nav class="top"><a class="brand" href="index.html"><img class="coin" src="img/icon-192.png" alt="">PaiYo</a><a href="index.html">Home</a><a href="guide.html" class="on">Guide</a><a href="privacy.html">Privacy</a></nav>
+<header class="band"><nav class="top"><a class="brand" href="index.html"><img class="coin" src="img/icon-192.png?v=1.3" alt="">PaiYo</a><a href="index.html">Home</a><a href="guide.html" class="on">Guide</a><a href="privacy.html">Privacy</a></nav>
 <h1>User guide</h1><p>Every screen, every control, and the answers to the questions testers ask.</p></header>
 <main class="sheet guide">
 {body}
